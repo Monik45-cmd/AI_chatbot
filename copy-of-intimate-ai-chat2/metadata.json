@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Intimate AI Chat",
+  "description": "An NSFW AI chatbot that can engage in conversation and generate images based on user requests. Features a dark, moody interface for an immersive experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
